@@ -1,0 +1,3 @@
+Model,Precision,Recall,mAP@0.5,mAP@0.5:0.95,Small-obj recall,Inference (ms),FPS,FP count,FN count
+Baseline (COCO yolov8s),0.7887,0.2217,0.1832,0.1067,0.0887,8.3774,119.3688,2209,28937
+Fine-tuned (yolov8s),0.7523,0.5293,0.4264,0.2514,0.3905,8.7542,114.2309,6479,17501
